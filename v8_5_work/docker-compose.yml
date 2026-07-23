@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  app:
+    build: .
+    container_name: trading_analyzer
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
